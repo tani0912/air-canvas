@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF8">
+        <meta name="viewport" content="width=device-width" , initial-scale="1">
+        <title> air canvas </title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1> air canvas </h1>
+        <p id="status">loading....</p>
+        <div id="toolbar">
+             <button data-color="#00e5ff">Blue</button>
+             <button data-color="#ff4fd8">Pink</button>
+             <button data-color="#ffe600">Yellow</button>
+             <button id="save">save</button>
+        </div>
+        <div id="stage">
+            <video id="video" autoplay playsinline muted></video>
+            <canvas id="drawing"></canvas>
+            <canvas id="cursor"></canvas>
+        </div>
+        <script type="module" src="script.js">s</script>
+    </body>
+</html>
